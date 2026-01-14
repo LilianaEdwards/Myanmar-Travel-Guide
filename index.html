@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Myanmar Travel Guide</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <h1 class="siteTitle" id="siteTitle">Myanmar Travel Guide</h1>
+
+    <div class="lang-switch">
+        <button onclick="setLanguage('en')">EN</button>
+        <button onclick="setLanguage('mm')">MM</button>
+    </div>
+</header>
+<!-- Hero Section -->
+<section class="hero">
+    <h2 id="hero-title" class="siteTitle">Explore Beautiful Myanmar</h2>
+    <p id="hero-desc">
+        Discover famous cities, cultural heritage, and natural beauty
+    </p>
+</section>
+<!-- BODY -->
+<!-- Cities Section -->
+<section class="cities">
+    <h2 id="city-title">Famous Cities</h2>
+
+    <div class="city-grid">
+        <div class="city-card">
+            <img src="https://res.cloudinary.com/rainforest-cruises/images/c_fill,g_auto/f_auto,q_auto/w_1120,h_650/v1623088422/Shwedagon-Pagoda-Guide-Sunset/Shwedagon-Pagoda-Guide-Sunset.jpg" alt="Yangon">
+            <h3 id="yangon-name">Shwedagon Pagoda</h3>
+            <p id="yangon-desc">Located in Yangon</p>
+        </div>
+
+        <div class="city-card">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.qyEnhYSTHWROvbtaMShDYgHaD4?pid=Api&P=0&h=220" alt="Bagan">
+            <h3 id="bagan-name">Bagan</h3>
+            <p id="bagan-desc">Ancient city of thousands of temples</p>
+        </div>
+
+        <div class="city-card">
+            <img src="https://media-cdn.tripadvisor.com/media/photo-s/03/d1/68/fe/maha-myat-muni-pagoda.jpg" alt="Mandalay">
+            <h3 id="mandalay-name">Mahar Myat Muni Pagoda</h3>
+            <p id="mandalay-desc">Cultural heart of Myanmar</p>
+        </div>
+
+        <div class="city-card">
+            <img src="http://davidlazarphoto.com/amp/wp-content/uploads/2013/06/03-three-fishermen-on-inle-lake-aerial.jpg" alt="Inle Lake">
+            <h3 id="inle-name">Inle Lake</h3>
+            <p id="inle-desc">Famous floating villages</p>
+        </div>
+
+        <div class="city-card">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.H-HhpopLeyPpnJu0h3i7LwHaEe?pid=Api&P=0&h=220" alt="Ngapali">
+            <h3 id="ngapali-name">Ngapali Beach</h3>
+            <p id="ngapali-desc">Beautiful white sand beach</p>
+        </div>
+    </div>
+</section>
+
+<!-- PLACES -->
+<section class="places">
+    <div class="navbar2">
+        <h2 id="exploreTitle">Places to Explore</h2>
+        <button class="view-more" onclick="viewMore()">View More>></button>
+    </div>
+    <div class="place-grid" id="placeGrid"></div>
+
+</section>
+
+<!-- MODAL -->
+<div class="modal" id="placeModal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">×</span>
+        <h2 id="modalName"></h2>
+        <p id="modalCity"></p>
+        <p id="modalDesc"></p>
+    </div>
+</div>
+
+<footer>
+    © 2026 Myanmar Travel Guide
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
